@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes drop {
+  0% {
+    transform: translateY(-250px) scale(0.9);
+    opacity: 0;
+  }
+
+  60% {
+    transform: translateY(8px) scale(1.02);
+  }
+
+  80% {
+    transform: translateY(-4px) scale(0.98);
+  }
+
+  100% {
+    transform: translateY(0) scale(0.95);
+  }
+}
+
+.animate-shake {
+  animation: shake 0.15s ease-in-out;
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  20% {
+    transform: translate(-2px, 3px);
+  }
+
+  40% {
+    transform: translate(3px, -1px);
+  }
+
+  60% {
+    transform: translate(-3px, -2px);
+  }
+
+  80% {
+    transform: translate(2px, 2px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.shadow-cyan-400 {
+  box-shadow: 0 8px 20px rgba(217, 110, 87, 0.2), 0 2px 8px rgba(217, 110, 87, 0.1);
+}
+
+.shadow-amber-400 {
+  box-shadow: 0 8px 20px rgba(134, 159, 136, 0.2), 0 2px 8px rgba(134, 159, 136, 0.1);
+}
